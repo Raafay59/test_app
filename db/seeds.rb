@@ -8,9 +8,9 @@
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
 Book.create!([
-    {title: "a"},
-    {title: "b"},
-    {title: "c"},
+    {title: "test"},
+    {title: "r"},
+    {title: "o"},
     {title: "d"},
-    {title: "e"}
+    {title: "u"}
 ])
